@@ -1,0 +1,23 @@
+/* keep tailwind base imports at the top */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* replace this section with plain css */
+.alert {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.alert-info {
+  background-color: #e0f2fe; /* light blue */
+  color: #075985; /* dark blue text */
+}
+.alert-warn {
+  background-color: #fef9c3; /* yellow */
+  color: #713f12;
+}
+.alert-danger {
+  background-color: #fee2e2; /* red */
+  color: #991b1b;
+}

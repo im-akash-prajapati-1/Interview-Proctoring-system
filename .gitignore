@@ -1,0 +1,21 @@
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+build/
+dist/
+.next/
+.env
+uploads/
+
+# IDE settings
+.vscode/
+.DS_Store
